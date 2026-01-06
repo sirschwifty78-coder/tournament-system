@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MatchPoint - Tournament Bracket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bracket-page">
+
+  <!-- Bracket Header -->
+  <div class="bracket-header">
+    <div class="bracket-title">
+      <h2>🏆 Tournament Bracket</h2>
+      <p class="bracket-subtitle">
+        <span id="player-count">0</span> players • 
+        <span id="round-count">0</span> rounds • 
+        <span id="bye-count">0</span> BYEs
+      </p>
+    </div>
+    <div class="bracket-actions">
+      <button onclick="location.href='setup.html'" class="secondary">← Back to Setup</button>
+      <button onclick="resetBracket()" class="secondary">Reset Bracket</button>
+      <button onclick="viewWinner()" class="secondary" id="view-winner-btn" style="display: none;">🏆 View Winner</button>
+      <button onclick="location.href='index.html'" class="secondary">New Tournament</button>
+    </div>
+  </div>
+
+  <!-- Bracket Container -->
+  <div id="bracket-container">
+    <div class="loading-message" id="loading-message">
+      ⚡ Generating tournament bracket...
+    </div>
+  </div>
+
+  <!-- Winner Section -->
+  <div id="winner-section">
+    <!-- Winner announcement will appear here -->
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="bracket.js"></script>
+</body>
+</html>
